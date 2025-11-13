@@ -1,0 +1,6 @@
+@pruebaNoseEstructura_HostAddress = http://localhost:5151
+
+GET {{pruebaNoseEstructura_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
